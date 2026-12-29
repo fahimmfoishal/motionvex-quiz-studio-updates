@@ -1,11 +1,11 @@
 {
- "version": "3.3.0",
- "url": "https://raw.githubusercontent.com/fahimmfoishal/motionvex-quiz-studio-updates/main/motionvex-quiz-studio-3.3.0-patch.zip.b64",
- "sha256": "8359babdb9857a5ed45b7a210f6854e4a07fd25fb1f7b192ff104ee242fb4f38",
- "notes": "New: channel font styles - pick a font style for each channel on the Channels page\nBuilt-in styles from popular quiz channels: Comic Logo, Chunky Rounded, Heavy Bold, Titan Display, Tall Heavy, Round Extra Bold, Blocky Sign, Playful Cartoon\nThe chosen font is used automatically in the intro, outro, title, questions, options and timer",
+ "version": "3.4.0",
+ "url": "https://raw.githubusercontent.com/fahimmfoishal/motionvex-quiz-studio-updates/main/motionvex-quiz-studio-3.4.0-patch.zip.b64",
+ "sha256": "974ad62315c6a3d2518e24b02916e24794dd137e6319cff95bcde007d445fb1f",
+ "notes": "New: animated cartoon splash intro when the app opens - click to enter\nBouncing A B C D tiles, comic MOTIONVEX QUIZ STUDIO logo, chameleon mascot and confetti",
  "files": {
-  "ui/index.html": "76f585425ed35ef2c59f7174a80191e56b3344fb4ccd9f040d0338fcf9f8de49",
-  "mvq/__init__.py": "c7aea23f7b58b5529883533ccbddd7115597b9ce5d28affff0873d63f7bf0af5",
+  "ui/index.html": "68d0dfbf69c3154df9266cb557d2f9cbb9f911a9b3b560b90cc00c5b0870513f",
+  "mvq/__init__.py": "c72636fee5f497a955ec6a9647e341286dd385fa6eceb29e364df40c77233b1c",
   "mvq/anim.py": "725e47a676377ec38e53bf2b933f9f94436bed606ba38a976a942eb82cd4a284",
   "mvq/brand.py": "eca44a175dad8e0c8313a5324dc5688deffa4f692b16c112aa7d0a5b3c675926",
   "mvq/celebdata.py": "13256ab4a79001f5fc776947b4b09621a7b15c081c292b02d35efd79dfca42c7",
@@ -32,6 +32,6 @@
   "mvq/trends.py": "ab41cee7283adafd2d79d221d9afee2431091ecb46cd940980a55b0a325fd026",
   "mvq/tts.py": "c504cb9f2eb79499c58a87aeee6190ba1a857169d2af3057a2f38106abb3759f",
   "mvq/voicepack.py": "5b997296e3fade1b09a1c10c0f5857d3ddda54bf8a35de47afdb1733ff855bf3",
-  "app.py": "3a3d7468d575258e7289812973d5dabe26c5af3251b291d50ae84ca751464bc9"
+  "app.py": "07f46a247d68b353c17ddae25f6a2bff9a9bb994798c2834d753f0f3f0ce5884"
  }
 }
