@@ -1,11 +1,11 @@
 {
- "version": "3.4.1",
- "url": "https://raw.githubusercontent.com/fahimmfoishal/motionvex-quiz-studio-updates/main/motionvex-quiz-studio-3.4.1-patch.zip.b64",
- "sha256": "88e3f09389ea06ffe399b68abd1af769bc3084e4372d2671b691e4c6dc258d52",
- "notes": "Redesigned splash intro: premium dark cartoon stage, orbiting A B C D tiles, shine logo, ENTER STUDIO button",
+ "version": "3.5.0",
+ "url": "https://raw.githubusercontent.com/fahimmfoishal/motionvex-quiz-studio-updates/main/motionvex-quiz-studio-3.5.0-patch.zip.b64",
+ "sha256": "83340d0a7cdf2ab64c163d633fade48d8f658ff972413472ad43cd8e4d166f42",
+ "notes": "Intro/outro voice matching: the AI voice now says Welcome to (channel), Today we are playing (game), Lets play\nWorks over custom intro/outro videos too - the video audio is ducked under the voice\nToday's game title pops up in the middle of the intro while the voice names it\nOutro voice: thanks and subscribe line, matched to the channel",
  "files": {
-  "ui/index.html": "3ef52cfa343aad7de68e378137e16968d950878f891e08997f88e29638e5e610",
-  "mvq/__init__.py": "ae124b1ec9747f2a9ce0d9fbbbeef08c645c206ed402d70dc8a45a67eafd34e7",
+  "ui/index.html": "eb9134dd3b59b05cb810ceb8d15fce1606c5c5419a7d13c83736a14740eccefd",
+  "mvq/__init__.py": "0f8f3f37507765ab1f64470301bf35bd22f316cf16f7439a3a037679d28577e1",
   "mvq/anim.py": "725e47a676377ec38e53bf2b933f9f94436bed606ba38a976a942eb82cd4a284",
   "mvq/brand.py": "eca44a175dad8e0c8313a5324dc5688deffa4f692b16c112aa7d0a5b3c675926",
   "mvq/celebdata.py": "13256ab4a79001f5fc776947b4b09621a7b15c081c292b02d35efd79dfca42c7",
@@ -23,7 +23,7 @@
   "mvq/music.py": "4ef8e52f41522efb2266b4bbc4c5873f6f3675567788cc270eb50c14c3457aaa",
   "mvq/paths.py": "511df52110258c6157032ea57fac4ee1875ade4369c4244d1a12bc4ff7f85bc6",
   "mvq/qgen.py": "6e48979616f146de34e169117fa640ae32b64efddc98e28375cbd5c3b20bca10",
-  "mvq/render.py": "81ecc2c77b0948a6073294b7fd354f8a78d3c060ebb6e5415f6e1b1c2fe2a2c6",
+  "mvq/render.py": "5af25b20c183028fa24768812c099749320e36e0a3ac99808e2f3ba54ca7e323",
   "mvq/script_parser.py": "e43db33f89219c2e5ee0be2f6150d02f94356a74a81c91a2eb81506ec467d514",
   "mvq/seo.py": "6e7f6375b24f3ca8967479b8ae549eeb2b4296fc902bbdc5ccbd3e514785df75",
   "mvq/sfx.py": "775ca7bef16846aa767f48aa1e1e7482d001b720133a003b906fe027568acde6",
@@ -32,6 +32,6 @@
   "mvq/trends.py": "ab41cee7283adafd2d79d221d9afee2431091ecb46cd940980a55b0a325fd026",
   "mvq/tts.py": "c504cb9f2eb79499c58a87aeee6190ba1a857169d2af3057a2f38106abb3759f",
   "mvq/voicepack.py": "5b997296e3fade1b09a1c10c0f5857d3ddda54bf8a35de47afdb1733ff855bf3",
-  "app.py": "d8c8b8997c56314133e582e64d7388594e690403a580b7c852ffc170c3915b9d"
+  "app.py": "50ab9141430a1936687ea9dca56d5dcc995efc854c74ee7304aff100307fda8e"
  }
 }
