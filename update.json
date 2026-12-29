@@ -1,11 +1,11 @@
 {
- "version": "3.1.1",
- "url": "https://raw.githubusercontent.com/fahimmfoishal/motionvex-quiz-studio-updates/main/motionvex-quiz-studio-3.1.1-patch.zip.b64",
- "sha256": "646c6d1d340aafacd1bc078b04f461b8e31a313b8fdf1586a40b148e2b3675be",
- "notes": "Fixed black corners around transparent logos\nLogo previews now keep their transparency everywhere",
+ "version": "3.2.0",
+ "url": "https://raw.githubusercontent.com/fahimmfoishal/motionvex-quiz-studio-updates/main/motionvex-quiz-studio-3.2.0-patch.zip.b64",
+ "sha256": "cc2901f96bf06d70f3b18b25319bfd0d3ffce7633ae2688343cae900665627a2",
+ "notes": "Upload a custom intro and outro video for each channel\nEach channel keeps its own intro and outro, saved with the channel\nCustom intro and outro play with their own sound during rendering",
  "files": {
-  "ui/index.html": "653896be33a1c94edb845cf72d67cb35334fcb678d868512e249cd35373c6e46",
-  "mvq/__init__.py": "f8bc8cf02e16b9bdb3cf2514ab5c91646b1f08b55fb7538b612cea4c70bc1bdb",
+  "ui/index.html": "2473ae65db44979fa67dbc9da44ee9d48e7042d002c7d7f84b46a18dadfad970",
+  "mvq/__init__.py": "f56b028e73272dfa4cc963ffc37bff7a67b863d103daf4a073762a5fa9df86a5",
   "mvq/anim.py": "725e47a676377ec38e53bf2b933f9f94436bed606ba38a976a942eb82cd4a284",
   "mvq/brand.py": "87d52f6b32efe5de0e6be47c10ea6585a76bcb8ae69b844e2d3973c21748c8c5",
   "mvq/celebdata.py": "13256ab4a79001f5fc776947b4b09621a7b15c081c292b02d35efd79dfca42c7",
@@ -23,7 +23,7 @@
   "mvq/music.py": "4ef8e52f41522efb2266b4bbc4c5873f6f3675567788cc270eb50c14c3457aaa",
   "mvq/paths.py": "511df52110258c6157032ea57fac4ee1875ade4369c4244d1a12bc4ff7f85bc6",
   "mvq/qgen.py": "6e48979616f146de34e169117fa640ae32b64efddc98e28375cbd5c3b20bca10",
-  "mvq/render.py": "2129a5a0f469d65b84cda6136afa2b4a3b36d2c80d442f94a49d002f8f3fda2c",
+  "mvq/render.py": "f1b1a717f20208b96436ea758bb9a7a34ad0b1b3d7244bb34e1f1a3e9ff57203",
   "mvq/script_parser.py": "e43db33f89219c2e5ee0be2f6150d02f94356a74a81c91a2eb81506ec467d514",
   "mvq/seo.py": "6e7f6375b24f3ca8967479b8ae549eeb2b4296fc902bbdc5ccbd3e514785df75",
   "mvq/sfx.py": "775ca7bef16846aa767f48aa1e1e7482d001b720133a003b906fe027568acde6",
@@ -32,6 +32,6 @@
   "mvq/trends.py": "ab41cee7283adafd2d79d221d9afee2431091ecb46cd940980a55b0a325fd026",
   "mvq/tts.py": "c504cb9f2eb79499c58a87aeee6190ba1a857169d2af3057a2f38106abb3759f",
   "mvq/voicepack.py": "5b997296e3fade1b09a1c10c0f5857d3ddda54bf8a35de47afdb1733ff855bf3",
-  "app.py": "fc77fb7c68364c16dd12e7017a9261a4be8081bb65802df96a8b1036f19b9b76"
+  "app.py": "555672914e3f42c8950ee7bd9124f14a8f949bf7bf0b30dc0be940ffec4686f4"
  }
 }
