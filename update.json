@@ -1,16 +1,16 @@
 {
- "version": "3.2.6",
- "url": "https://raw.githubusercontent.com/fahimmfoishal/motionvex-quiz-studio-updates/main/motionvex-quiz-studio-3.2.6-patch.zip.b64",
- "sha256": "da635ef667eb2d49df5604d033fabfc81e4425e3fca88e8f2b9cd332e26522df",
- "notes": "The update dialog now appears only once\nClicking Update now installs and restarts without a second dialog",
+ "version": "3.3.0",
+ "url": "https://raw.githubusercontent.com/fahimmfoishal/motionvex-quiz-studio-updates/main/motionvex-quiz-studio-3.3.0-patch.zip.b64",
+ "sha256": "8359babdb9857a5ed45b7a210f6854e4a07fd25fb1f7b192ff104ee242fb4f38",
+ "notes": "New: channel font styles - pick a font style for each channel on the Channels page\nBuilt-in styles from popular quiz channels: Comic Logo, Chunky Rounded, Heavy Bold, Titan Display, Tall Heavy, Round Extra Bold, Blocky Sign, Playful Cartoon\nThe chosen font is used automatically in the intro, outro, title, questions, options and timer",
  "files": {
-  "ui/index.html": "dcca73e129fe63931470e38e18967878e8f817ea4d0a29c5f7439873c09f87ae",
-  "mvq/__init__.py": "3323c37b5c69020df7c6c0cf207d467334dd8ad3ddd126b60cb4fc6473fc654d",
+  "ui/index.html": "76f585425ed35ef2c59f7174a80191e56b3344fb4ccd9f040d0338fcf9f8de49",
+  "mvq/__init__.py": "c7aea23f7b58b5529883533ccbddd7115597b9ce5d28affff0873d63f7bf0af5",
   "mvq/anim.py": "725e47a676377ec38e53bf2b933f9f94436bed606ba38a976a942eb82cd4a284",
-  "mvq/brand.py": "87d52f6b32efe5de0e6be47c10ea6585a76bcb8ae69b844e2d3973c21748c8c5",
+  "mvq/brand.py": "eca44a175dad8e0c8313a5324dc5688deffa4f692b16c112aa7d0a5b3c675926",
   "mvq/celebdata.py": "13256ab4a79001f5fc776947b4b09621a7b15c081c292b02d35efd79dfca42c7",
   "mvq/countries.py": "daeacf9a17d338006d6cc1f5eacb9eb372a866be927129fa727e377de2d920be",
-  "mvq/design.py": "23d2034d550492d1085199ee9f85df4fba72963d17f33eee13828d4487de0fe5",
+  "mvq/design.py": "3b9df71ec0944aca1fe3d748048d918f34cc41199d92e462c7ad52f73a57fa4d",
   "mvq/emoji.py": "1afb46765416e5ecb0a01bdf4fbe8af4c21bcd5d7c0c7e85a188646b5501df12",
   "mvq/emojidata.py": "74ea1bdaa20252446bdcc524b9dfe0bf681bbe71c7df908aff44bf2b11aa3861",
   "mvq/enhance.py": "29dba95f18a16c130506de5a655fb8ca892e6ce5e828108440cbc30ab950293a",
@@ -23,7 +23,7 @@
   "mvq/music.py": "4ef8e52f41522efb2266b4bbc4c5873f6f3675567788cc270eb50c14c3457aaa",
   "mvq/paths.py": "511df52110258c6157032ea57fac4ee1875ade4369c4244d1a12bc4ff7f85bc6",
   "mvq/qgen.py": "6e48979616f146de34e169117fa640ae32b64efddc98e28375cbd5c3b20bca10",
-  "mvq/render.py": "f1b1a717f20208b96436ea758bb9a7a34ad0b1b3d7244bb34e1f1a3e9ff57203",
+  "mvq/render.py": "81ecc2c77b0948a6073294b7fd354f8a78d3c060ebb6e5415f6e1b1c2fe2a2c6",
   "mvq/script_parser.py": "e43db33f89219c2e5ee0be2f6150d02f94356a74a81c91a2eb81506ec467d514",
   "mvq/seo.py": "6e7f6375b24f3ca8967479b8ae549eeb2b4296fc902bbdc5ccbd3e514785df75",
   "mvq/sfx.py": "775ca7bef16846aa767f48aa1e1e7482d001b720133a003b906fe027568acde6",
@@ -32,6 +32,6 @@
   "mvq/trends.py": "ab41cee7283adafd2d79d221d9afee2431091ecb46cd940980a55b0a325fd026",
   "mvq/tts.py": "c504cb9f2eb79499c58a87aeee6190ba1a857169d2af3057a2f38106abb3759f",
   "mvq/voicepack.py": "5b997296e3fade1b09a1c10c0f5857d3ddda54bf8a35de47afdb1733ff855bf3",
-  "app.py": "97ae9d1fbec094db5dec8e80d822980c7ac4e58e4f4a480cf23848fc122b7002"
+  "app.py": "3a3d7468d575258e7289812973d5dabe26c5af3251b291d50ae84ca751464bc9"
  }
 }
