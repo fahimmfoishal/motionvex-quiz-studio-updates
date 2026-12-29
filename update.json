@@ -1,6 +1,1 @@
-{
-  "version": "3.0.0",
-  "url": "https://raw.githubusercontent.com/fahimmfoishal/motionvex-quiz-studio-updates/main/motionvex-quiz-studio-3.0.0-patch.zip.b64",
-  "sha256": "ca8dda964931380f4ed7c127117ac925f32193c81205acba0bac5b8384f3d8ad",
-  "notes": "MOTIONVEX Quiz Studio 3.0.0 is here!\nOne shareable .exe - install it on any Windows PC, no setup files\nForced cartoon update popup in the center of the screen\nCheck for updates button + version chip in the app\nAll quiz, voice, picture and video features included"
-}
+{"notes":"MOTIONVEX logo now shows in the title bar and taskbar\nNo more Python icon - it is a proper MOTIONVEX app now","sha256":"277ceccb8255a9d75c4cd392a1614150b11ec7907d4dce808578db158263b221","url":"https://raw.githubusercontent.com/fahimmfoishal/motionvex-quiz-studio-updates/main/motionvex-quiz-studio-3.0.1-patch.zip.b64","version":"3.0.1"}
