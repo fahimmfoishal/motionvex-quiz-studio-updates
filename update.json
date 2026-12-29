@@ -1,11 +1,11 @@
 {
- "version": "3.4.0",
- "url": "https://raw.githubusercontent.com/fahimmfoishal/motionvex-quiz-studio-updates/main/motionvex-quiz-studio-3.4.0-patch.zip.b64",
- "sha256": "974ad62315c6a3d2518e24b02916e24794dd137e6319cff95bcde007d445fb1f",
- "notes": "New: animated cartoon splash intro when the app opens - click to enter\nBouncing A B C D tiles, comic MOTIONVEX QUIZ STUDIO logo, chameleon mascot and confetti",
+ "version": "3.4.1",
+ "url": "https://raw.githubusercontent.com/fahimmfoishal/motionvex-quiz-studio-updates/main/motionvex-quiz-studio-3.4.1-patch.zip.b64",
+ "sha256": "88e3f09389ea06ffe399b68abd1af769bc3084e4372d2671b691e4c6dc258d52",
+ "notes": "Redesigned splash intro: premium dark cartoon stage, orbiting A B C D tiles, shine logo, ENTER STUDIO button",
  "files": {
-  "ui/index.html": "68d0dfbf69c3154df9266cb557d2f9cbb9f911a9b3b560b90cc00c5b0870513f",
-  "mvq/__init__.py": "c72636fee5f497a955ec6a9647e341286dd385fa6eceb29e364df40c77233b1c",
+  "ui/index.html": "3ef52cfa343aad7de68e378137e16968d950878f891e08997f88e29638e5e610",
+  "mvq/__init__.py": "ae124b1ec9747f2a9ce0d9fbbbeef08c645c206ed402d70dc8a45a67eafd34e7",
   "mvq/anim.py": "725e47a676377ec38e53bf2b933f9f94436bed606ba38a976a942eb82cd4a284",
   "mvq/brand.py": "eca44a175dad8e0c8313a5324dc5688deffa4f692b16c112aa7d0a5b3c675926",
   "mvq/celebdata.py": "13256ab4a79001f5fc776947b4b09621a7b15c081c292b02d35efd79dfca42c7",
@@ -32,6 +32,6 @@
   "mvq/trends.py": "ab41cee7283adafd2d79d221d9afee2431091ecb46cd940980a55b0a325fd026",
   "mvq/tts.py": "c504cb9f2eb79499c58a87aeee6190ba1a857169d2af3057a2f38106abb3759f",
   "mvq/voicepack.py": "5b997296e3fade1b09a1c10c0f5857d3ddda54bf8a35de47afdb1733ff855bf3",
-  "app.py": "07f46a247d68b353c17ddae25f6a2bff9a9bb994798c2834d753f0f3f0ce5884"
+  "app.py": "d8c8b8997c56314133e582e64d7388594e690403a580b7c852ffc170c3915b9d"
  }
 }
