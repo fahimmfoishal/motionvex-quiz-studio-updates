@@ -1,11 +1,11 @@
 {
- "version": "3.2.3",
- "url": "https://raw.githubusercontent.com/fahimmfoishal/motionvex-quiz-studio-updates/main/motionvex-quiz-studio-3.2.3-patch.zip.b64",
- "sha256": "314105b48ac5f51b1ce82ba91c33282d7d2ce324a033e0bb0dd6dd8bc9a938e0",
- "notes": "A clear Check for updates button in the header\nClick it any time while working - the update popup appears instantly",
+ "version": "3.2.4",
+ "url": "https://raw.githubusercontent.com/fahimmfoishal/motionvex-quiz-studio-updates/main/motionvex-quiz-studio-3.2.4-patch.zip.b64",
+ "sha256": "aededdb35db0ef35b582b138581ba5f90ed24711cd409591c2461d640c6b8b20",
+ "notes": "Intro and outro previews now follow the channel you are editing\nSwitching channels clears the previous preview\nPreviewing a channel with no custom intro or outro shows a clear notice",
  "files": {
-  "ui/index.html": "2616a27f91b1707ab9625646d75ce1358e8a7152b6d1a572c3c59d3269e5b611",
-  "mvq/__init__.py": "b1480226fc961b0faadaf52c65c0683320b8b4af64192a6390b76873fb3db05b",
+  "ui/index.html": "b9fc31ba2d9afa3b5c8077b5948e918e77953d09dfdb9b7645d67c63e0b35022",
+  "mvq/__init__.py": "2256504e920ff8a17521686bcf704dfd5f73c779dc7c2ad2f0edd0ff12e04c89",
   "mvq/anim.py": "725e47a676377ec38e53bf2b933f9f94436bed606ba38a976a942eb82cd4a284",
   "mvq/brand.py": "87d52f6b32efe5de0e6be47c10ea6585a76bcb8ae69b844e2d3973c21748c8c5",
   "mvq/celebdata.py": "13256ab4a79001f5fc776947b4b09621a7b15c081c292b02d35efd79dfca42c7",
@@ -32,6 +32,6 @@
   "mvq/trends.py": "ab41cee7283adafd2d79d221d9afee2431091ecb46cd940980a55b0a325fd026",
   "mvq/tts.py": "c504cb9f2eb79499c58a87aeee6190ba1a857169d2af3057a2f38106abb3759f",
   "mvq/voicepack.py": "5b997296e3fade1b09a1c10c0f5857d3ddda54bf8a35de47afdb1733ff855bf3",
-  "app.py": "b456bdeb18c08727c16efa9b9e382b519c0e22fa5cf9f3d554bddad751746991"
+  "app.py": "354316a5fd9ed276d33fbba73469858a8a3c2829634505f0bd1043be45a15a41"
  }
 }
